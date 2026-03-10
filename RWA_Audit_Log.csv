@@ -1,13 +1,13 @@
-Scan Date,Protocol,Status,Link
-2026-03-10,https://www.canton.network/ecosystem,⚠️ HK CONTEXT FOUND,https://www.canton.network/ecosystem
-2026-03-10,https://polymesh.network/governance,HUB OFFLINE,https://polymesh.network/governance
-2026-03-10,https://www.hashkey.com/en-gb/exchange/compliance,VERIFIED ACTIVE,https://www.hashkey.com/en-gb/exchange/compliance
-2026-03-10,https://www.securitize.io/resources/white-papers,HUB OFFLINE,https://www.securitize.io/resources/white-papers
-2026-03-10,https://www.provenance.io/ecosystem,HUB OFFLINE,https://www.provenance.io/ecosystem
-2026-03-10,https://www.ondo.finance/transparency,HUB OFFLINE,https://www.ondo.finance/transparency
-2026-03-10,https://www.superstate.co/products,VERIFIED ACTIVE,https://www.superstate.co/products
-2026-03-10,https://www.mountainprotocol.com/transparency,HUB OFFLINE,https://www.mountainprotocol.com/transparency
-2026-03-10,https://www.franklintempleton.com/investments/options/digital-assets/benji,VERIFIED ACTIVE,https://www.franklintempleton.com/investments/options/digital-assets/benji
-2026-03-10,https://www.hsbc.com.hk/investments/products/gold/tokenised-gold/,HUB OFFLINE,https://www.hsbc.com.hk/investments/products/gold/tokenised-gold/
-2026-03-10,https://www.bochk.com/en/aboutus/announcements.html,HUB OFFLINE,https://www.bochk.com/en/aboutus/announcements.html
-2026-03-10,https://www.jpmorgan.com/onyx/index,VERIFIED ACTIVE,https://www.jpmorgan.com/onyx/index
+Date,Protocol,Status,Alpha,Link
+2026-03-10,https://www.canton.network/ecosystem,ACTIVE,Backing: US Govt Debt | Custody: Digital Native Custody | SFC Alignment: MEDIUM,https://www.canton.network/ecosystem
+2026-03-10,https://polymesh.network/governance,HUB OFFLINE,Target server rejected automated audit request.,https://polymesh.network/governance
+2026-03-10,https://www.hashkey.com/en-gb/exchange/compliance,ACTIVE,Backing: Private Credit | Custody: Self-Custodial/Undisclosed | SFC Alignment: MEDIUM,https://www.hashkey.com/en-gb/exchange/compliance
+2026-03-10,https://www.securitize.io/resources/white-papers,HUB OFFLINE,Target server rejected automated audit request.,https://www.securitize.io/resources/white-papers
+2026-03-10,https://www.provenance.io/ecosystem,HUB OFFLINE,Target server rejected automated audit request.,https://www.provenance.io/ecosystem
+2026-03-10,https://www.ondo.finance/transparency,HUB OFFLINE,Target server rejected automated audit request.,https://www.ondo.finance/transparency
+2026-03-10,https://www.superstate.co/products,ACTIVE,Backing: Private Credit | Custody: Self-Custodial/Undisclosed | SFC Alignment: MEDIUM,https://www.superstate.co/products
+2026-03-10,https://www.mountainprotocol.com/transparency,HUB OFFLINE,Target server rejected automated audit request.,https://www.mountainprotocol.com/transparency
+2026-03-10,https://www.franklintempleton.com/investments/options/digital-assets/benji,ACTIVE,Backing: Private Credit | Custody: Self-Custodial/Undisclosed | SFC Alignment: MEDIUM,https://www.franklintempleton.com/investments/options/digital-assets/benji
+2026-03-10,https://www.hsbc.com.hk/investments/products/gold/tokenised-gold/,HUB OFFLINE,Target server rejected automated audit request.,https://www.hsbc.com.hk/investments/products/gold/tokenised-gold/
+2026-03-10,https://www.bochk.com/en/aboutus/announcements.html,VERIFICATION REQ,Analyst Note: Manual review required due to ConnectTimeout,https://www.bochk.com/en/aboutus/announcements.html
+2026-03-10,https://www.jpmorgan.com/onyx/index,ACTIVE,Backing: Private Credit | Custody: Self-Custodial/Undisclosed | SFC Alignment: MEDIUM,https://www.jpmorgan.com/onyx/index
