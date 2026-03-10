@@ -10,25 +10,55 @@
         <h1 class="text-3xl font-bold mb-2">Institutional RWA Monitor</h1>
         <p class="text-slate-400 mb-8">Real-time 2026 Compliance Tracking</p>
         
-        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
-            <p class="text-sm text-slate-500 mb-4">Live data from: RWA_Audit_Log.csv</p>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 shadow-2xl">
             <table class="w-full text-left">
                 <thead class="border-b border-slate-700 text-slate-400 text-sm">
                     <tr>
                         <th class="py-3">Protocol</th>
                         <th class="py-3">SFC Compliance Hint</th>
-                        <th class="py-3">Action</th>
+                        <th class="py-3 text-right">Action</th>
                     </tr>
                 </thead>
-                <tbody class="divide-y divide-slate-800">
-                    <tr>
-                        <td class="py-4">Centrifuge</td>
-                        <td class="py-4 text-green-400 font-mono text-xs">Awaiting 2026 Circular</td>
-                        <td class="py-4 text-blue-400">View Audit</td>
-                    </tr>
-                </tbody>
+                <tbody id="data-table" class="divide-y divide-slate-800">
+                    </tbody>
             </table>
         </div>
     </div>
+
+    <script>
+        async function loadRWAData() {
+            try {
+                // Fetch your CSV file from the same folder
+                const response = await fetch('RWA_Audit_Log.csv');
+                const data = await response.text();
+                const rows = data.split('\n').slice(1); // Skip the header row
+                const tableBody = document.getElementById('data-table');
+
+                rows.forEach(row => {
+                    const columns = row.split(',');
+                    if (columns.length < 2) return; // Skip empty rows
+
+                    const [date, protocol, hint, link] = columns;
+                    
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td class="py-4 font-medium text-slate-200">${protocol.replace(/"/g, '')}</td>
+                        <td class="py-4">
+                            <span class="px-2 py-1 rounded text-[10px] font-bold ${hint.includes('⚠️') ? 'bg-yellow-500/10 text-yellow-400 border border-yellow-500/20' : 'bg-slate-800 text-slate-500'}">
+                                ${hint.replace(/"/g, '')}
+                            </span>
+                        </td>
+                        <td class="py-4 text-right">
+                            <a href="${link}" target="_blank" class="text-blue-400 hover:text-blue-300 text-sm font-semibold">View Audit →</a>
+                        </td>
+                    `;
+                    tableBody.appendChild(tr);
+                });
+            } catch (error) {
+                console.error('Error loading CSV:', error);
+            }
+        }
+        loadRWAData();
+    </script>
 </body>
 </html>
