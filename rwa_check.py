@@ -1,53 +1,72 @@
 import asyncio
 import csv
+import os
+import requests
 from datetime import datetime
-from crawl4ai import AsyncWebCrawler
+from bs4 import BeautifulSoup
+
+# Function to handle scraping without heavy dependencies
+def simple_scrape(url):
+    try:
+        headers = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+        }
+        # Request the page content
+        response = requests.get(url, headers=headers, timeout=15)
+        
+        if response.status_code == 200:
+            soup = BeautifulSoup(response.text, 'html.parser')
+            text = soup.get_text().lower()
+            
+            # 2026 HK Regulatory Keyword Hunt
+            hk_keywords = ["sfc", "sfo", "hong kong", "hkma", "type 1", "type 9", "professional investor"]
+            sfc_status = "⚠️ HK REGULATORY CONTEXT FOUND" if any(kw in text for kw in hk_keywords) else "Awaiting 2026 Update"
+            
+            # Search for the first relevant document link
+            reg_link = url
+            for link in soup.find_all('a', href=True):
+                href = link['href'].lower()
+                if any(x in href for x in ['audit', 'compliance', 'legal', 'pdf', 'transparency']):
+                    # Ensure the link is a full URL
+                    if link['href'].startswith('http'):
+                        reg_link = link['href']
+                    else:
+                        base = url.split('//')[-1].split('/')[0]
+                        protocol = url.split('//')[0]
+                        reg_link = f"{protocol}//{base}/{link['href'].lstrip('/')}"
+                    break
+                    
+            return sfc_status, reg_link
+    except Exception as e:
+        return f"Scan Failed: {str(e)[:20]}", url
+    
+    return "No Data Found", url
 
 async def main():
-    # Focused targets for HK/APAC Institutional interest
-    deep_links = [
-        "https://www.ondo.finance/transparency",          # Focused on USDY/OUSG in HK
-        "https://www.centrifuge.io/reports",             # Private credit focus
-        "https://docs.maple.finance/security/audits",     # Institutional lending
-        "https://www.hashkey.com/en-US/blog/rwa",         # HK-Licensed leader
-        "https://www.securitize.io/platform/compliance"   # Global compliance gold standard
-    ]
+    targets_file = "targets.txt"
+    csv_file = "RWA_Audit_Log.csv"
 
-    csv_file = r"C:\Marcus-Henri\RWA Auditor\RWA_Audit_Log.csv"
+    # 1. Load targets from targets.txt
+    if not os.path.exists(targets_file):
+        print(f"Error: {targets_file} not found.")
+        return
+    
+    with open(targets_file, "r") as f:
+        deep_links = [line.strip() for line in f if line.strip() and not line.startswith("#")]
 
-    # Initialize CSV with HK-Specific headers
+    print(f"--- Launching Global 50 RWA Audit (Direct Mode) ---")
+    
+    # 2. Write to CSV
     with open(csv_file, mode='w', newline='', encoding='utf-8') as f:
         writer = csv.writer(f)
         writer.writerow(["Scan Date", "Protocol", "SFC Compliance Hint", "HK Regulatory Link"])
-
-    async with AsyncWebCrawler(verbose=True) as crawler:
-        print(f"--- Running 2026 HK SFC Compliance Scan ---")
         
         for url in deep_links:
-            result = await crawler.arun(url=url, bypass_cache=True, magic=True)
-            sfc_status = "No HK-Specific Mention"
-            reg_link = "Check Manual Hub"
+            status, link = simple_scrape(url)
+            writer.writerow([datetime.now().strftime("%Y-%m-%d"), url, status, link])
+            print(f"[+] Scanned: {url}")
 
-            if result.success:
-                content = result.markdown.lower()
-                
-                # 2026 HK Regulatory Keyword Hunt
-                hk_keywords = ["sfc", "sfo", "hong kong", "mas", "type 1", "type 9", "professional investor"]
-                if any(kw in content for kw in hk_keywords):
-                    sfc_status = "⚠️ HK REGULATORY MENTION FOUND"
-                
-                # Sifting for 2026 Audit/Legal PDFs
-                links = result.media.get('links', [])
-                for link in links:
-                    l_url = link.get('href', '').lower()
-                    if any(x in l_url for x in ['audit', 'compliance', 'legal', 'sfc']):
-                        reg_link = link.get('href')
-                        break
-                
-                with open(csv_file, mode='a', newline='', encoding='utf-8') as f:
-                    writer = csv.writer(f)
-                    writer.writerow([datetime.now().strftime("%Y-%m-%d"), url, sfc_status, reg_link])
-                print(f"[+] Scanned HK Context for: {url}")
+    print(f"--- Scan Complete. CSV Updated ---")
 
 if __name__ == "__main__":
     asyncio.run(main())

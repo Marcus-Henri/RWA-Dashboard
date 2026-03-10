@@ -1,6 +1,51 @@
 Scan Date,Protocol,SFC Compliance Hint,HK Regulatory Link
-2026-03-10,https://www.ondo.finance/transparency,No HK-Specific Mention,Check Manual Hub
-2026-03-10,https://www.centrifuge.io/reports,No HK-Specific Mention,Check Manual Hub
-2026-03-10,https://docs.maple.finance/security/audits,No HK-Specific Mention,Check Manual Hub
-2026-03-10,https://www.hashkey.com/en-US/blog/rwa,No HK-Specific Mention,Check Manual Hub
-2026-03-10,https://www.securitize.io/platform/compliance,No HK-Specific Mention,Check Manual Hub
+2026-03-10,https://www.canton.network/ecosystem,⚠️ HK REGULATORY CONTEXT FOUND,https://www.canton.network/ecosystem
+2026-03-10,https://polymesh.network/governance,No Data Found,https://polymesh.network/governance
+2026-03-10,https://www.rayls.com/transparency,No Data Found,https://www.rayls.com/transparency
+2026-03-10,https://www.hashkey.com/en-US/blog/rwa,Awaiting 2026 Update,https://www.hashkey.com/en-US/blog/rwa
+2026-03-10,https://www.securitize.io/platform/compliance,Awaiting 2026 Update,https://www.securitize.io/platform/compliance
+2026-03-10,https://www.provenance.io/ecosystem,No Data Found,https://www.provenance.io/ecosystem
+2026-03-10,https://www.kinexys.com/transparency,Awaiting 2026 Update,https://www.kinexys.com/transparency
+2026-03-10,https://www.avax.network/about/blog/progmat-migrates-2b-tokenized-securities-to-avalanche,Awaiting 2026 Update,"https://www.avax.network/legal/privacy-policy"""
+2026-03-10,https://www.hsbc.com/news-and-media/hsbc-news/hsbc-launches-tokenised-gold-for-retail-investors-in-hong-kong,No Data Found,https://www.hsbc.com/news-and-media/hsbc-news/hsbc-launches-tokenised-gold-for-retail-investors-in-hong-kong
+2026-03-10,https://www.bochk.com/en/aboutus/announcements.html,No Data Found,https://www.bochk.com/en/aboutus/announcements.html
+2026-03-10,https://www.ondo.finance/transparency,No Data Found,https://www.ondo.finance/transparency
+2026-03-10,https://www.superstate.co/products,Awaiting 2026 Update,https://www.superstate.co/products
+2026-03-10,https://www.mountainprotocol.com/transparency,No Data Found,https://www.mountainprotocol.com/transparency
+2026-03-10,https://www.spiko.xyz/transparency,No Data Found,https://www.spiko.xyz/transparency
+2026-03-10,https://www.franklintempleton.com/investments/options/digital-assets/benji,Awaiting 2026 Update,https://www.franklintempleton.com/investments/options/digital-assets/benji
+2026-03-10,https://www.blackrock.com/us/individual/products/333011/blackrock-usd-institutional-digital-liquidity-fund,⚠️ HK REGULATORY CONTEXT FOUND,https://www.blackrock.com/us/individual/literature/brochure/understanding-ishares-etf-dividend-distributions-en-us.pdf
+2026-03-10,https://www.circle.com/en/usyc,Awaiting 2026 Update,https://www.circle.com/transparency
+2026-03-10,https://www.wisdomtree.com/investments/digital-assets/digital-funds,No Data Found,https://www.wisdomtree.com/investments/digital-assets/digital-funds
+2026-03-10,https://www.tether.to/en/transparency,⚠️ HK REGULATORY CONTEXT FOUND,https://www.tether.to/en/transparency
+2026-03-10,https://www.ethena.fi/en/transparency,No Data Found,https://www.ethena.fi/en/transparency
+2026-03-10,https://www.centrifuge.io/reports,No Data Found,https://www.centrifuge.io/reports
+2026-03-10,https://docs.maple.finance/security/audits,No Data Found,https://docs.maple.finance/security/audits
+2026-03-10,https://goldfinch.finance/transparency,No Data Found,https://goldfinch.finance/transparency
+2026-03-10,https://clearpool.finance/transparency,No Data Found,https://clearpool.finance/transparency
+2026-03-10,https://www.truefi.io/transparency,Scan Failed: HTTPSConnectionPool(,https://www.truefi.io/transparency
+2026-03-10,https://www.credix.finance/transparency,Awaiting 2026 Update,https://www.credix.finance/transparency
+2026-03-10,https://huma.finance/transparency,No Data Found,https://huma.finance/transparency
+2026-03-10,https://www.jia.xyz/transparency,No Data Found,https://www.jia.xyz/transparency
+2026-03-10,https://www.jito.network/transparency,No Data Found,https://www.jito.network/transparency
+2026-03-10,https://www.pendle.finance/rwa-transparency,No Data Found,https://www.pendle.finance/rwa-transparency
+2026-03-10,https://www.realt.co/transparency,No Data Found,https://www.realt.co/transparency
+2026-03-10,https://www.lofty.ai/transparency,Awaiting 2026 Update,https://www.lofty.ai/transparency
+2026-03-10,https://www.propy.com/transparency,Awaiting 2026 Update,https://www.propy.com/transparency
+2026-03-10,https://www.homebase.co/transparency,Awaiting 2026 Update,https://www.homebase.co/transparency
+2026-03-10,https://www.parcl.co/transparency,No Data Found,https://www.parcl.co/transparency
+2026-03-10,https://www.fraction.co/transparency,No Data Found,https://www.fraction.co/transparency
+2026-03-10,https://www.solidblock.co/transparency,Awaiting 2026 Update,https://www.solidblock.co/transparency
+2026-03-10,https://www.vairt.com/transparency,Awaiting 2026 Update,https://www.vairt.com/transparency
+2026-03-10,https://www.binaryx.com/transparency,No Data Found,https://www.binaryx.com/transparency
+2026-03-10,https://www.estateguru.co/transparency,No Data Found,https://www.estateguru.co/transparency
+2026-03-10,https://www.paxos.com/paxg-transparency,⚠️ HK REGULATORY CONTEXT FOUND,https://www.paxos.com/./regulation-and-transparency/
+2026-03-10,https://www.tether.to/en/gold-transparency,⚠️ HK REGULATORY CONTEXT FOUND,https://www.tether.to/en/transparency
+2026-03-10,https://www.dovu.earth/transparency,No Data Found,https://www.dovu.earth/transparency
+2026-03-10,https://www.klimadao.finance/transparency,Awaiting 2026 Update,https://www.klimadao.finance/transparency
+2026-03-10,https://www.landx.fi/transparency,Awaiting 2026 Update,https://www.landx.fi/transparency
+2026-03-10,https://www.toucan.earth/transparency,Awaiting 2026 Update,https://www.toucan.earth/transparency
+2026-03-10,https://www.mimo.capital/transparency,No Data Found,https://www.mimo.capital/transparency
+2026-03-10,https://www.reserve.org/transparency,No Data Found,https://www.reserve.org/transparency
+2026-03-10,https://www.aurora.plus/transparency,No Data Found,https://www.aurora.plus/transparency
+2026-03-10,https://www.carbonable.io/transparency,No Data Found,https://www.carbonable.io/transparency

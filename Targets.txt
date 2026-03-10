@@ -1,0 +1,59 @@
+# --- INFRASTRUCTURE & BANK-NATIVE ---
+https://www.canton.network/ecosystem
+https://polymesh.network/governance
+https://www.rayls.com/transparency
+https://www.hashkey.com/en-US/blog/rwa
+https://www.securitize.io/platform/compliance
+https://www.provenance.io/ecosystem
+https://www.kinexys.com/transparency
+https://www.avax.network/about/blog/progmat-migrates-2b-tokenized-securities-to-avalanche
+https://www.hsbc.com/news-and-media/hsbc-news/hsbc-launches-tokenised-gold-for-retail-investors-in-hong-kong
+https://www.bochk.com/en/aboutus/announcements.html
+
+# --- TREASURIES & FIXED INCOME ---
+https://www.ondo.finance/transparency
+https://www.superstate.co/products
+https://www.mountainprotocol.com/transparency
+https://www.spiko.xyz/transparency
+https://www.franklintempleton.com/investments/options/digital-assets/benji
+https://www.blackrock.com/us/individual/products/333011/blackrock-usd-institutional-digital-liquidity-fund
+https://www.circle.com/en/usyc
+https://www.wisdomtree.com/investments/digital-assets/digital-funds
+https://www.tether.to/en/transparency
+https://www.ethena.fi/en/transparency
+
+# --- PRIVATE CREDIT & SME LENDING ---
+https://www.centrifuge.io/reports
+https://docs.maple.finance/security/audits
+https://goldfinch.finance/transparency
+https://clearpool.finance/transparency
+https://www.truefi.io/transparency
+https://www.credix.finance/transparency
+https://huma.finance/transparency
+https://www.jia.xyz/transparency
+https://www.jito.network/transparency
+https://www.pendle.finance/rwa-transparency
+
+# --- REAL ESTATE (GLOBAL) ---
+https://www.realt.co/transparency
+https://www.lofty.ai/transparency
+https://www.propy.com/transparency
+https://www.homebase.co/transparency
+https://www.parcl.co/transparency
+https://www.fraction.co/transparency
+https://www.solidblock.co/transparency
+https://www.vairt.com/transparency
+https://www.binaryx.com/transparency
+https://www.estateguru.co/transparency
+
+# --- COMMODITIES & ESG ---
+https://www.paxos.com/paxg-transparency
+https://www.tether.to/en/gold-transparency
+https://www.dovu.earth/transparency
+https://www.klimadao.finance/transparency
+https://www.landx.fi/transparency
+https://www.toucan.earth/transparency
+https://www.mimo.capital/transparency
+https://www.reserve.org/transparency
+https://www.aurora.plus/transparency
+https://www.carbonable.io/transparency
